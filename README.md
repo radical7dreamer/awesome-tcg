@@ -146,6 +146,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 - [TCGplayer API docs](https://docs.tcgplayer.com/) - Documentation for the TCGplayer developer API.
 - [CardTrader](https://www.cardtrader.com) - European marketplace with a seller network.
 - [Hareruya](https://www.hareruyamtg.com/) - Japanese Magic retailer with English pages.
+- [SoldFetch Pokémon Card Value Checker](https://soldfetch.com/tools/pokemon-card-value-checker) - Compare displayed prices from recent eBay sold listings for Pokémon cards, with five free searches per day shared across SoldFetch tools.
 
 ## Grading
 
