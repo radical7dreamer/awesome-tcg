@@ -75,6 +75,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 - [Yugipedia](https://yugipedia.com/) - Community wiki for cards, sets and the anime.
 - [Project Ignis](https://github.com/ProjectIgnis) - Open-source project behind a free Yu-Gi-Oh! simulator.
 - [EDOPro](https://github.com/ProjectIgnis/EDOPro) - Client for dueling online with the Project Ignis core.
+- [Yu-Gi-Oh! Combo Atlas](https://yugiohcombo.com/) - Step-by-step Yu-Gi-Oh! combo guides with archetype pages, card text popups and a banlist tracker.
 
 ## One Piece
 
