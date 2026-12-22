@@ -138,6 +138,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 ## Collection tracking
 
 - [Cardstashr](https://cardstashr.com) - Free digital binder for Pokemon, Magic, Yu-Gi-Oh and One Piece collections. No login needed.
+- [CollectAIO](https://www.collectaio.com/guides/pokemon-card-collection-tracker) - Track duplicate Pokemon cards by printing and compare sold prices with current listings.
 
 ## Prices and marketplaces
 
