@@ -138,6 +138,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 ## Collection tracking
 
 - [Cardstashr](https://cardstashr.com) - Free digital binder for Pokemon, Magic, Yu-Gi-Oh and One Piece collections. No login needed.
+- [Collector AI: TCG Card Scanner](https://tcgcardcollector.com) - iPhone app that scans a Pokemon card, matches its exact set and card number, and tracks the collection's value using public market data, updated daily.
 
 ## Prices and marketplaces
 
