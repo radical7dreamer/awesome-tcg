@@ -147,6 +147,8 @@ This is a list of trading card game resources: official sites, rules, deck build
 - [CardTrader](https://www.cardtrader.com) - European marketplace with a seller network.
 - [Hareruya](https://www.hareruyamtg.com/) - Japanese Magic retailer with English pages.
 
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Free calculator showing what a Whatnot seller actually keeps after category commission and payment processing, with break-even price.
+
 ## Grading
 
 - [PSA](https://www.psacard.com) - Grading company with a certificate lookup.
