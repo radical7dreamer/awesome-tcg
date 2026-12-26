@@ -151,6 +151,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 
 - [PSA](https://www.psacard.com) - Grading company with a certificate lookup.
 - [Beckett](https://www.beckett.com) - Grading company and price guide publisher.
+- [PokeSlab](https://pokeslab.app) - Checks a Pokemon card's centering and condition from a photo and estimates a grade before you send it to PSA or CGC.
 
 ## Playing online
 
