@@ -134,6 +134,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 - [Gundam Card Game (official)](https://gundam-gcg.com) - Bandai's page for the Gundam card game.
 - [Weiss Schwarz (official)](https://en.ws-tcg.com) - Bushiroad's English page for Weiss Schwarz.
 - [Final Fantasy TCG (official)](https://fftcg.square-enix-games.com/en/) - Square Enix's page for the Final Fantasy card game.
+- [VG Counter](https://vg-fight-table.rizen-mastun-8434.chatgpt.site/) - An unofficial Cardfight!! Vanguard counter that shows both players’ boosted column power, damage, soul and Energy on their phones.
 
 ## Collection tracking
 
