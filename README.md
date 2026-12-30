@@ -57,6 +57,7 @@ This is a list of trading card game resources: official sites, rules, deck build
 - [Moxfield](https://moxfield.com/) - Deck builder with playtesting.
 - [Archidekt](https://archidekt.com/) - Visual deck builder.
 - [MTGTop8](https://www.mtgtop8.com/) - Tournament deck archive.
+- [MTG Deck With](https://mtg.deck-with.com) - Search of competitive tournament decklists by card.
 - [Cube Cobra](https://cubecobra.com/) - Build, share and draft cubes.
 - [17Lands](https://www.17lands.com/) - Draft statistics from Arena players.
 - [Draftsim](https://www.draftsim.com/) - Draft simulator and pick helper.
